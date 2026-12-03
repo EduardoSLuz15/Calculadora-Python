@@ -11,9 +11,9 @@ Calculadora de terminal feita em Python, com as quatro operações básicas.
 3. No terminal, rode: `python calculadora.py`
 
 ## O que eu aprendi
-- funções
-- try/except
-- while
+- funções: separei cada operação em uma função com `def` e `return`
+- try/except: evita que o programa feche quando a pessoa digita algo inválido
+- while: para que possa repetir a calculadora
 
 ## Autor
 EduardoLuz
